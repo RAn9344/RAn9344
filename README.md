@@ -1,21 +1,80 @@
-# 💫 About Me:
-## 🌟 About Me  <br><br>👋 Hey there! I'm **Ranjith**, a passionate **Python Full Stack Developer** specializing in **Django** and **AWS** deployment. I love crafting scalable and efficient backend solutions while ensuring a seamless user experience through **React** and **Tailwind CSS** for responsive, modern UI design.   <br><br>⚡ My skill set includes:  <br>- 🐍 **Python (Django & Flask)** - Building robust backend applications  <br>- ☁️ **AWS** - Deploying and managing cloud infrastructure  <br>- ⚛️ **React** - Creating interactive & dynamic front-end components  <br>- 🎨 **Tailwind CSS** - Designing sleek, responsive interfaces  <br><br>💡 I thrive on problem-solving, debugging tricky errors, and refining **aesthetic precision** in web design. My approach is **structured, iterative, and creative**, constantly evolving as I explore **modern web development tools**.  <br><br>🔗 **Let's connect and build awesome projects together!**  <br>
+<div align="center">
 
+# Hi there, I'm Ranjith Kumar R 👋
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/lovely_pasanga_no_rules) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/ranjith1011kumar) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@https://youtube.com/@devranjith10?si=TovqjJInVmv93pbd) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rishiranjith1011@gmail.com) 
+### Full-Stack Software Engineer · Python · Java (Spring Boot) · AI/ML
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=RAn9344&theme=jolly&hide_border=false&include_all_commits=false&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=RAn9344&theme=jolly&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=RAn9344&theme=jolly&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
+Building scalable web systems, REST APIs, and applied Computer Vision / Deep Learning solutions.
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=RAn9344&limit=5&theme=blue-green&combine_all_yearly_contributions=true)
+[![Portfolio](https://img.shields.io/badge/Portfolio-devranjith.netlify.app-0ea5e9?style=for-the-badge&logo=netlify&logoColor=white)](https://devranjith.netlify.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ranjith1011kumar-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ranjith1011kumar/)
+[![YouTube](https://img.shields.io/badge/YouTube-devranjith10-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@devranjith10)
+[![Email](https://img.shields.io/badge/Email-rishiranjith1011%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rishiranjith1011@gmail.com)
+
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=RAn9344&icon=8&color=12)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🚀 About Me
+
+- 💼 **Python Developer at SYSTECH** (2+ years building web, API & desktop applications)
+- 🎓 **M.Sc. Computer Science** — Bharathidasan University (BDU), Tiruchirappalli
+- 🛠️ **Focus Areas:** Full-Stack Web Architecture, REST APIs, Applied Deep Learning / Computer Vision, Clean SDLC
+- 🌍 Based in **Tamil Nadu, India** · Open to Full-Stack, Backend & Python/Java Engineering roles
+
+---
+
+## ⭐ Featured Projects
+
+| Project | Domain | Tech Stack | Link |
+|---|---|---|---|
+| **AI Smart Wearable Glasses — Driver Fatigue Detection** | Vision AI · Wearable UI | React 19, TypeScript, Vite 6, MediaPipe, Google GenAI, Express | [View Repo](https://github.com/RAn9344/Contact-Lens) |
+| **LHM Hospital Practice Management System** | Enterprise Backend | Java 21, Spring Boot 3, Spring Security (JWT), MySQL 8, JUnit 5 | [View Repo](https://github.com/RAn9344/lhm-hospital-management-system) |
+| **CyberShield — Network Threat Detection (CNN)** | Cybersecurity · Deep Learning | Python, Flask, TensorFlow/Keras CNN, scikit-learn, PDF Reports | [View Repo](https://github.com/RAn9344/network_threat_cnn) |
+| **Color-Blind Assistive Vision App** | Computer Vision · Accessibility | Python, Flask, YOLOv8n, OpenCV, HSV Filtering, Voice Utils | [View Repo](https://github.com/RAn9344/color_blind_assist) |
+| **Fake Review Detection Platform** | NLP · Full-Stack Web | Python, Flask, Auth, Admin Dashboard, HTML/CSS | [View Repo](https://github.com/RAn9344/Fake_review) |
+| **Green Operation — Downtime Prediction** | ML · Industrial Analytics | Python, Flask, scikit-learn, Jupyter, Dashboard UI | [View Repo](https://github.com/RAn9344/Green_Operation) |
+
+---
+
+## 💻 Tech Stack
+
+**Languages**  
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Java](https://img.shields.io/badge/Java_21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+
+**Backend, Frontend & Databases**  
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot_3-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
+![React](https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405e?style=for-the-badge&logo=sqlite&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4ea94b?style=for-the-badge&logo=mongodb&logoColor=white)
+
+**AI / ML, Cloud & Tooling**  
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+![Ranjith's GitHub Stats](https://github-readme-stats.vercel.app/api?username=RAn9344&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=RAn9344&theme=tokyonight&hide_border=true&layout=compact)
+
+![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=RAn9344&theme=tokyonight&hide_border=true)
+
+</div>
